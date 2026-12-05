@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DDX FITNESS — место для тренировок, здоровья и новых достижений.">
+    <title>DDX FITNESS — фитнес-клуб</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a class="header__logo" href="#hero" aria-label="DDX Fitness — на главную">
+                <span class="header__logo-first">DDX</span>
+                <span class="header__logo-second">FITNESS</span>
+            </a>
+
+            <nav class="header__nav" aria-label="Основная навигация">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item"><a class="header__link" href="#hero">Главная</a></li>
+                    <li class="header__nav-item"><a class="header__link" href="#tariffs">Тарифы</a></li>
+                    <li class="header__nav-item"><a class="header__link" href="#gallery">Галерея</a></li>
+                    <li class="header__nav-item"><a class="header__link" href="#advantages">Преимущества</a></li>
+                    <li class="header__nav-item"><a class="header__link" href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a class="header__cta" href="#tariffs">Выбрать абонемент</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero" id="hero">
+            <div class="hero__content">
+                <p class="hero__label">ТВОЁ ВРЕМЯ СТАТЬ СИЛЬНЕЕ</p>
+                <h1 class="hero__title">DDX <span class="hero__title-accent">FITNESS</span></h1>
+                <p class="hero__subtitle">Твоё тело — твой главный проект.</p>
+                <p class="hero__text">Тренируйся в удобном темпе, ставь цели и каждый день становись ближе к лучшей версии себя.</p>
+                <a class="hero__button" href="#tariffs">Начать тренироваться</a>
+            </div>
+            <div class="hero__decor" aria-hidden="true">
+                <span class="hero__decor-text">MOVE<br>YOUR<br>LIMITS</span>
+            </div>
+        </section>
+
+        <section class="tariffs section" id="tariffs">
+            <div class="section__heading">
+                <p class="section__eyebrow">ВЫБЕРИ СВОЙ ПЛАН</p>
+                <h2 class="section__title">Тарифы</h2>
+                <p class="section__text">Подбери абонемент под свои цели и график.</p>
+            </div>
+
+            <div class="tariffs__list">
+                <article class="tariffs__card">
+                    <h3 class="tariffs__card-title">Light</h3>
+                    <p class="tariffs__card-subtitle">Для первых шагов</p>
+                    <p class="tariffs__card-price">1 900 <span>₽ / месяц</span></p>
+                    <ul class="tariffs__features">
+                        <li class="tariffs__feature">Тренажёрный зал</li>
+                        <li class="tariffs__feature">Кардиозона</li>
+                        <li class="tariffs__feature">Вводная тренировка</li>
+                    </ul>
+                    <a class="tariffs__button" href="#contacts">Выбрать тариф</a>
+                </article>
+
+                <article class="tariffs__card tariffs__card--popular">
+                    <p class="tariffs__popular-label">ПОПУЛЯРНЫЙ</p>
+                    <h3 class="tariffs__card-title">Smart</h3>
+                    <p class="tariffs__card-subtitle">Для активного ритма</p>
+                    <p class="tariffs__card-price">2 400 <span>₽ / месяц</span></p>
+                    <ul class="tariffs__features">
+                        <li class="tariffs__feature">Всё из тарифа Light</li>
+                        <li class="tariffs__feature">Групповые тренировки</li>
+                        <li class="tariffs__feature">Помощь тренера</li>
+                    </ul>
+                    <a class="tariffs__button tariffs__button--accent" href="#contacts">Выбрать тариф</a>
+                </article>
+
+                <article class="tariffs__card">
+                    <h3 class="tariffs__card-title">Infinity</h3>
+                    <p class="tariffs__card-subtitle">Максимум возможностей</p>
+                    <p class="tariffs__card-price">2 800 <span>₽ / месяц</span></p>
+                    <ul class="tariffs__features">
+                        <li class="tariffs__feature">Все зоны клуба</li>
+                        <li class="tariffs__feature">Спа-зона</li>
+                        <li class="tariffs__feature">Гостевые посещения</li>
+                    </ul>
+                    <a class="tariffs__button" href="#contacts">Выбрать тариф</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery section" id="gallery">
+            <div class="section__heading">
+                <p class="section__eyebrow">ТВОЯ НОВАЯ ПРИВЫЧКА</p>
+                <h2 class="section__title">Галерея клуба</h2>
+                <p class="section__text">Пространство, в котором хочется двигаться вперёд.</p>
+            </div>
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--large">
+                    <img class="gallery__image" src="images/original_67c5da4d06ed3daa340ecfbd_687a1003668984.56366263.jpg" alt="Тренировка в тренажёрном зале">
+                    <p class="gallery__caption">Тренажёрный зал</p>
+                </div>
+                <div class="gallery__item">
+                    <img class="gallery__image" src="images/orig (1).jpg" alt="Кардиотренировка">
+                    <p class="gallery__caption">Кардиозона</p>
+                </div>
+                <div class="gallery__item">
+                    <img class="gallery__image" src="images/i (6).jpg" alt="Групповое занятие">
+                    <p class="gallery__caption">Групповые занятия</p>
+                </div>
+                <div class="gallery__item">
+                    <img class="gallery__image" src="images/XXL_height (1).jpg" alt="Зона отдыха и спа">
+                    <p class="gallery__caption">Зона отдыха</p>
+                </div>
+                <div class="gallery__item">
+                    <img class="gallery__image" src="images/svobodnye_vesa.jpg" alt="Зона свободных весов">
+                    <p class="gallery__caption">Свободные веса</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages section" id="advantages">
+            <div class="section__heading">
+                <p class="section__eyebrow">ПОЧЕМУ МЫ</p>
+                <h2 class="section__title">Тренируйся с комфортом</h2>
+            </div>
+            <div class="advantages__list">
+                <article class="advantages__item">
+                    <span class="advantages__number">01</span>
+                    <h3 class="advantages__item-title">Современное оборудование</h3>
+                    <p class="advantages__item-text">Удобные тренажёры для разных групп мышц и любого уровня подготовки.</p>
+                </article>
+                <article class="advantages__item">
+                    <span class="advantages__number">02</span>
+                    <h3 class="advantages__item-title">Опытные тренеры</h3>
+                    <p class="advantages__item-text">Специалисты помогут составить план и подскажут, как выполнять упражнения.</p>
+                </article>
+                <article class="advantages__item">
+                    <span class="advantages__number">03</span>
+                    <h3 class="advantages__item-title">Удобный график</h3>
+                    <p class="advantages__item-text">Приходи на тренировку в удобное время и занимайся в своём ритме.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contacts section" id="contacts">
+            <div class="contacts__content">
+                <p class="section__eyebrow">СДЕЛАЙ ПЕРВЫЙ ШАГ</p>
+                <h2 class="contacts__title">Готов начать?</h2>
+                <p class="contacts__text">Приходи знакомиться с клубом. Мы поможем выбрать подходящий тариф.</p>
+                <a class="contacts__button" href="tel:+79886215538">Позвонить нам</a>
+            </div>
+            <div class="contacts__details">
+                <p class="contacts__label">АДРЕС</p>
+                <p class="contacts__value">г. Омск, ул. Герценва 34</p>
+                <p class="contacts__label">ТЕЛЕФОН</p>
+                <p class="contacts__value"><a href="tel:+79886215538">+7 (988) 621-55-38</a></p>
+                <p class="contacts__label">ВРЕМЯ РАБОТЫ</p>
+                <p class="contacts__value">Ежедневно, 6:00- 00:00</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <a class="footer__logo" href="#hero">DDX <span>FITNESS</span></a>
+            <p class="footer__copy">© 2026 DDX FITNESS. Все права НЕ защищены.</p>
+            <a class="footer__up" href="#hero">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
